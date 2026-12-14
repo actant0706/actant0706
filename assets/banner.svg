@@ -1,0 +1,86 @@
+<svg width="1200" height="320" viewBox="0 0 1200 320" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="320" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B1120"/>
+      <stop offset="55%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+    <radialGradient id="glowLeft" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(220 70) rotate(25) scale(460 220)">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowRight" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1010 260) rotate(-15) scale(420 210)">
+      <stop offset="0%" stop-color="#818CF8" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="50%" stop-color="#818CF8"/>
+      <stop offset="100%" stop-color="#34D399"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#1E293B" stroke-width="1" opacity="0.55"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="320" rx="18" fill="url(#bg)"/>
+  <rect width="1200" height="320" rx="18" fill="url(#grid)"/>
+  <rect width="1200" height="320" rx="18" fill="url(#glowLeft)"/>
+  <rect width="1200" height="320" rx="18" fill="url(#glowRight)"/>
+  <rect x="0.75" y="0.75" width="1198.5" height="318.5" rx="17.25" stroke="#334155" stroke-opacity="0.7" stroke-width="1.5"/>
+
+  <!-- Top accent bar -->
+  <rect x="48" y="0" width="220" height="3" rx="1.5" fill="url(#accent)"/>
+
+  <!-- Left: Emblem + Wordmark -->
+  <g transform="translate(56, 56)">
+    <rect x="0" y="0" width="54" height="54" rx="14" fill="#0F172A" stroke="#38BDF8" stroke-opacity="0.55" stroke-width="1.5"/>
+    <path d="M27 12L41 40H34.5L27 24.5L19.5 40H13L27 12Z" fill="url(#accent)"/>
+    <circle cx="27" cy="36" r="3.2" fill="#34D399"/>
+
+    <text x="72" y="25" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" letter-spacing="2.2">GITHUB / ACTANT0706</text>
+    <text x="72" y="54" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="34" font-weight="700" letter-spacing="-0.5">Actant Lab</text>
+  </g>
+
+  <!-- Main tagline -->
+  <text x="56" y="160" fill="#E2E8F0" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="24" font-weight="600">
+    Engineering Reliability &amp; Audit Skills for ML Research
+  </text>
+  <text x="56" y="192" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="16">
+    Catching silent bugs in PyTorch, HuggingFace, and benchmark code before they corrupt your numbers.
+  </text>
+
+  <!-- Three metric / positioning pills -->
+  <g transform="translate(56, 228)" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13">
+    <rect x="0" y="0" width="184" height="34" rx="17" fill="#0F172A" stroke="#38BDF8" stroke-opacity="0.45"/>
+    <circle cx="18" cy="17" r="4" fill="#38BDF8"/>
+    <text x="32" y="21.5" fill="#E2E8F0">12 Pitfall Classes</text>
+
+    <rect x="198" y="0" width="212" height="34" rx="17" fill="#0F172A" stroke="#818CF8" stroke-opacity="0.45"/>
+    <circle cx="216" cy="17" r="4" fill="#818CF8"/>
+    <text x="230" y="21.5" fill="#E2E8F0">Zero-Dependency AST</text>
+
+    <rect x="424" y="0" width="218" height="34" rx="17" fill="#0F172A" stroke="#34D399" stroke-opacity="0.45"/>
+    <circle cx="442" cy="17" r="4" fill="#34D399"/>
+    <text x="456" y="21.5" fill="#E2E8F0">Mandatory Repro Gate</text>
+  </g>
+
+  <!-- Right: Mini terminal preview card -->
+  <g transform="translate(760, 56)">
+    <rect x="0" y="0" width="384" height="208" rx="12" fill="#020617" stroke="#334155" stroke-width="1.2"/>
+    <circle cx="18" cy="18" r="4.5" fill="#F87171"/>
+    <circle cx="34" cy="18" r="4.5" fill="#FBBF24"/>
+    <circle cx="50" cy="18" r="4.5" fill="#34D399"/>
+    <text x="72" y="22" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5">ml-pitfall-audit — audit pipeline</text>
+    <line x1="0" y1="34" x2="384" y2="34" stroke="#1E293B" stroke-width="1"/>
+
+    <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5">
+      <text x="16" y="60" fill="#38BDF8">$ python3 scripts/pre_scan.py ./repo</text>
+      <text x="16" y="86" fill="#94A3B8">[AST]  ML-A1  eval.py:42   missing eval()</text>
+      <text x="16" y="108" fill="#94A3B8">[AST]  ML-C1  optim.py:88  silent fallback</text>
+      <text x="16" y="130" fill="#94A3B8">[AST]  ML-D1  train.py:119 unscaled accum</text>
+      <text x="16" y="160" fill="#818CF8">[SKILL] running minimal repro script...</text>
+      <text x="16" y="186" fill="#34D399">[PASS]  CONFIRMED with runnable evidence</text>
+    </g>
+  </g>
+</svg>
