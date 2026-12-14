@@ -60,19 +60,6 @@
 
 ---
 
-### How Our Audit Workflow Works
-
-```mermaid
-flowchart LR
-    A[ML Repo] --> B[scripts/pre_scan.py<br/>Stdlib AST Scan]
-    B --> C[Domain SKILL.md<br/>Deep Context Read]
-    C --> D[verify-and-repro<br/>Minimal Runnable Test]
-    D -->|Reproduces Discrepancy| E[CONFIRMED]
-    D -->|Unverified / Intentional| F[NEEDS_CHECK / DISMISSED]
-```
-
----
-
 ### Focus & Ecosystem
 
 <div align="center">
