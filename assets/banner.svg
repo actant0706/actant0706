@@ -44,43 +44,43 @@
 
   <!-- Main tagline -->
   <text x="56" y="160" fill="#E2E8F0" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="24" font-weight="600">
-    Engineering Reliability &amp; Audit Skills for ML Research
+    Stop Coding Agents from Silently Faking Success
   </text>
   <text x="56" y="192" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="16">
-    Catching silent bugs in PyTorch, HuggingFace, and benchmark code before they corrupt your numbers.
+    Cross-model adversarial review, anti-degradation codeflow, and runnable-evidence gates.
   </text>
 
-  <!-- Three metric / positioning pills -->
+  <!-- Three positioning pills -->
   <g transform="translate(56, 228)" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13">
-    <rect x="0" y="0" width="184" height="34" rx="17" fill="#0F172A" stroke="#38BDF8" stroke-opacity="0.45"/>
+    <rect x="0" y="0" width="194" height="34" rx="17" fill="#0F172A" stroke="#38BDF8" stroke-opacity="0.45"/>
     <circle cx="18" cy="17" r="4" fill="#38BDF8"/>
-    <text x="32" y="21.5" fill="#E2E8F0">12 Pitfall Classes</text>
+    <text x="32" y="21.5" fill="#E2E8F0">Cross-Vendor Judge</text>
 
-    <rect x="198" y="0" width="212" height="34" rx="17" fill="#0F172A" stroke="#818CF8" stroke-opacity="0.45"/>
-    <circle cx="216" cy="17" r="4" fill="#818CF8"/>
-    <text x="230" y="21.5" fill="#E2E8F0">Zero-Dependency AST</text>
+    <rect x="208" y="0" width="226" height="34" rx="17" fill="#0F172A" stroke="#818CF8" stroke-opacity="0.45"/>
+    <circle cx="226" cy="17" r="4" fill="#818CF8"/>
+    <text x="240" y="21.5" fill="#E2E8F0">Anti-Degradation Slices</text>
 
-    <rect x="424" y="0" width="218" height="34" rx="17" fill="#0F172A" stroke="#34D399" stroke-opacity="0.45"/>
-    <circle cx="442" cy="17" r="4" fill="#34D399"/>
-    <text x="456" y="21.5" fill="#E2E8F0">Mandatory Repro Gate</text>
+    <rect x="448" y="0" width="194" height="34" rx="17" fill="#0F172A" stroke="#34D399" stroke-opacity="0.45"/>
+    <circle cx="466" cy="17" r="4" fill="#34D399"/>
+    <text x="480" y="21.5" fill="#E2E8F0">Runnable Evidence</text>
   </g>
 
   <!-- Right: Mini terminal preview card -->
-  <g transform="translate(760, 56)">
-    <rect x="0" y="0" width="384" height="208" rx="12" fill="#020617" stroke="#334155" stroke-width="1.2"/>
+  <g transform="translate(756, 56)">
+    <rect x="0" y="0" width="388" height="208" rx="12" fill="#020617" stroke="#334155" stroke-width="1.2"/>
     <circle cx="18" cy="18" r="4.5" fill="#F87171"/>
     <circle cx="34" cy="18" r="4.5" fill="#FBBF24"/>
     <circle cx="50" cy="18" r="4.5" fill="#34D399"/>
-    <text x="72" y="22" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5">ml-pitfall-audit — audit pipeline</text>
-    <line x1="0" y1="34" x2="384" y2="34" stroke="#1E293B" stroke-width="1"/>
+    <text x="72" y="22" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5">actant v0.7 — evidence gate</text>
+    <line x1="0" y1="34" x2="388" y2="34" stroke="#1E293B" stroke-width="1"/>
 
-    <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5">
-      <text x="16" y="60" fill="#38BDF8">$ python3 scripts/pre_scan.py ./repo</text>
-      <text x="16" y="86" fill="#94A3B8">[AST]  ML-A1  eval.py:42   missing eval()</text>
-      <text x="16" y="108" fill="#94A3B8">[AST]  ML-C1  optim.py:88  silent fallback</text>
-      <text x="16" y="130" fill="#94A3B8">[AST]  ML-D1  train.py:119 unscaled accum</text>
-      <text x="16" y="160" fill="#818CF8">[SKILL] running minimal repro script...</text>
-      <text x="16" y="186" fill="#34D399">[PASS]  CONFIRMED with runnable evidence</text>
+    <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12">
+      <text x="16" y="60" fill="#38BDF8">$ actant-battle   # probe-or-drop review</text>
+      <text x="16" y="84" fill="#38BDF8">$ actant-codeflow # fresh worker + 2-strike</text>
+      <text x="16" y="108" fill="#94A3B8">$ python3 scripts/fallback_scan.py --git-diff</text>
+      <text x="16" y="132" fill="#94A3B8">[SCAN] 0 silent fallbacks, tests locked</text>
+      <text x="16" y="160" fill="#818CF8">$ actant-check    # cross-vendor judge</text>
+      <text x="16" y="186" fill="#34D399">[PASS] Verified by independent model</text>
     </g>
   </g>
 </svg>
